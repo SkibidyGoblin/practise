@@ -1,0 +1,40 @@
+html {
+    background-color: lavender;
+    font-size: 20px;
+    border: 10px solid black;
+  }
+  
+  ul {
+    background: red;
+    padding: 10px;
+    border: 1px solid black;
+  }
+  
+  li {
+    margin-left: 20px;
+  }
+
+  .wrapper{
+    display:flex;
+
+  }
+
+  .col1{
+    flex:1;
+    margin:5%;
+
+  }
+
+  .col1,
+   col2{
+    background-color: aliceblue;
+
+  }
+
+  @media screen and (width >= 600px) {
+    .wrapper {
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      column-gap: 5%;
+    }
+  }
